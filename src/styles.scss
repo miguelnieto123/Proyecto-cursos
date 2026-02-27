@@ -1,1 +1,95 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f4f7;
+}
+
+
+header {
+  background-color: #1dc22a;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+
+.card {
+  background: white;
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #095bb3;
+  color: white;
+  width: 100%;
+}
+
+.btn-warning {
+  background-color: #f4b400;
+  color: white;
+  margin-right: 5px;
+}
+
+.btn-danger {
+  background-color: #e53935;
+  color: white;
+}
+
+
+.course-item {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+
+.estado {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.activo {
+  background-color: #d4edda;
+  color: #2e7d32;
+}
+
+.inactivo {
+  background-color: #f8d7da;
+  color: #c62828;
+}
